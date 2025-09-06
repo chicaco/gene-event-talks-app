@@ -1,0 +1,39 @@
+
+[
+  {
+    "title": "大規模言語モデルの未来",
+    "speakers": ["鈴木 聡"],
+    "categories": ["AI", "LLM", "機械学習"],
+    "description": "最新の大規模言語モデルの動向と、今後の技術的進化について探ります。"
+  },
+  {
+    "title": "次世代ウェブパフォーマンス最適化",
+    "speakers": ["高橋 恵子"],
+    "categories": ["Web", "パフォーマンス", "フロントエンド"],
+    "description": "Core Web Vitalsを超えて。ユーザー体感を最大化するための新しいアプローチを紹介します。"
+  },
+  {
+    "title": "Node.jsによるマイクロサービスアーキテクチャ",
+    "speakers": ["田中 健"],
+    "categories": ["Node.js", "バックエンド", "アーキテクチャ"],
+    "description": "スケーラブルで保守性の高いシステムをNode.jsで構築するための実践的な設計パターンを解説します。"
+  },
+  {
+    "title": "CSS GridとFlexboxのモダンレイアウト術",
+    "speakers": ["伊藤 さくら", "渡辺 浩二"],
+    "categories": ["CSS", "フロントエンド", "デザイン"],
+    "description": "複雑なUIも思いのままに。CSS GridとFlexboxを組み合わせた効果的なレイアウト手法を学びます。"
+  },
+  {
+    "title": "TypeScriptと型安全なAPI設計",
+    "speakers": ["山本 太郎"],
+    "categories": ["TypeScript", "API", "バックエンド"],
+    "description": "静的型付けを活かして、堅牢でドキュメント化されたAPIを効率的に開発する方法論。"
+  },
+  {
+    "title": "WebAssemblyが開く新たな可能性",
+    "speakers": ["中村 美咲"],
+    "categories": ["WebAssembly", "Web", "パフォーマンス"],
+    "description": "ブラウザ上でネイティブに近いパフォーマンスを実現するWebAssemblyの基礎から応用までを概観します。"
+  }
+]
